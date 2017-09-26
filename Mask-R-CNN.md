@@ -1,9 +1,5 @@
-　MASK R-CNN 은 RoIAlign 과 클래스별 마스크 분리라는 멋진 아이디어를 제시해주었다.
-이 두가지는 변화는 기존의 RoIPool 등을 대체하며 새로운 표준이 될 것으로 보인다.이제 Object Detection 과 semantic segmentation 은 별개의 작업이 아니게 되었다.
-　MASK R-CNN 은 Faster R-CNN 의 계보를 잇는 후계자이다.
-Faster R-CNN 와 마찬가지로 영상에서 여러 ROI 후보를 제안한다.
-제안된 ROI 후보는 곧 경계 박스이며 해당 위치의 특징맵을 RoIAlign 방식으로 추출한다.
-추출된 특징맵으로부터 오브젝트의 클래스를 분류함과 동시에 오브젝트의 마스크를 얻는다.
+　MASK R-CNN 은 RoIAlign 과 클래스별 마스크 분리라는 멋진 아이디어를 제시해주었다. 이 두가지는 변화는 기존의 RoIPool 등을 대체하며 새로운 표준이 될 것으로 보인다.이제 Object Detection 과 semantic segmentation 은 별개의 작업이 아니게 되었다.
+　MASK R-CNN 은 Faster R-CNN 의 계보를 잇는 후계자이다. Faster R-CNN 와 마찬가지로 영상에서 여러 ROI 후보를 제안한다. 제안된 ROI 후보는 곧 경계 박스이며 해당 위치의 특징맵을 RoIAlign 방식으로 추출한다. 추출된 특징맵으로부터 오브젝트의 클래스를 분류함과 동시에 오브젝트의 마스크를 얻는다.
 
 ![Mask R-CNN network structure](https://i.imgur.com/FIjW3xm.png)
 
