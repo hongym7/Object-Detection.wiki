@@ -2,7 +2,7 @@
 제안된 ROI 후보는 곧 경계 박스이며 해당 위치의 특징맵을 RoIAlign 방식으로 추출한다.
 추출된 특징맵으로부터 오브젝트의 클래스를 분류함과 동시에 오브젝트의 마스크를 얻는다
 
-![Mask R-CNN network structure](https://imgur.com/FIjW3xm)
+![Mask R-CNN network structure](https://i.imgur.com/FIjW3xm.png)
 
 　원본 영상의 좌상단의 15x15 영역이 RoI (= 경계박스)다. 
 CNN은 원본 이미지 128x128 을 입력 받아 25 x 25 의 특징맵을 출력한다.
