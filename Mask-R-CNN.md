@@ -36,3 +36,7 @@ RoIAlign
 * Avoid any quantization, realizing alignment between mask and instance(e.g. use x/16x/16 instead of [x/16][x/16])
 * Use bilinear interpolation on feature map
 * Compared to RoIWarp, which also adopts bilinear resampling, proving the effectiveness of RoIAlign mainly comes from alignment instead of bilinear interpolation.
+
+
+
+[Thesis](https://research.fb.com/wp-content/uploads/2017/08/maskrcnn.pdf)
