@@ -1,4 +1,3 @@
-# Mask R-CNN
 
 Faster R-CNN 와 마찬가지로 영상에서 여러 ROI 후보를 제안한다.
 제안된 ROI 후보는 곧 경계 박스이며 해당 위치의 특징맵을 RoIAlign 방식으로 추출한다.
