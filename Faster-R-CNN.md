@@ -1,4 +1,4 @@
-## (RPN(Region Proposal Network) + Fast R-CNN)
+## RPN(Region Proposal Network) + Fast R-CNN
 
 Faster-CNN 의 궁극적인 목적은 Resion proposal network 와 Fast R-CNN object detection network 간의 computation 을 share 하는것임.
 
