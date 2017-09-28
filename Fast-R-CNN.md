@@ -8,9 +8,9 @@
 1. Takes an input and a set of bounding boxes. ex) 1000, 2000 개
 2. Generate convolutional feature maps.
 3. For each bbox, get a fixed-length feature verctor form ROI pooling layer
-4. Outputs have two information
-*+ K+1 class labels
-*+ Bounding box locations
+4. Outputs have two information  
+K+1 class labels  
+Bounding box locations
 
 문제점 : Test-time 중 Selective Search 시간이 오래 걸린다. 2초. 기존 R-CNN에서는 큰 비중이 아니었지만, 속도가 빨라진 현재 Fast R-CNN에서는 큰 비중을 차지한다. Selective Search 는 GPU가 아닌 CPU에서 돈다.
 
