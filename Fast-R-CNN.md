@@ -1,3 +1,5 @@
+![Fast R CNN](https://i.imgur.com/qzi7drY.jpg)
+
 　Fast R-CNN에서는 SPP-Net을 사용하다가 'bin의 갯수와 Model의 성능이 크게 상관없다'라는 경험적 데이터에 근거하여 하나의 bin만을 사용한 것이다. 이 방법으로 SPP-Net의 3단계 파이프라인에서 오는 학습단계의 성능(시간)문제를 해결할 수 있었으며, SPP-Net에서 Conv Net을 학습시키지 못했던 문제또한 개선하였다.(SVM->Softmax) 이 작다면 작을 수 있는 변화가 모델의 큰 변화를 주도한 셈이다. (SPP-Net에서 사용한 SPP를 single-level로 사용)
 
 Feature Extraction  
