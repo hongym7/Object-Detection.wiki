@@ -39,4 +39,7 @@ Loss Function
 * ti*: Ground-truth box  
   
 Bounding box regression 과정(Lreg)에서는 4개의 coordinate들에 대해 다음과 같은 연산을 취한 후,
-![Loss Function](https://i.imgur.com/rYk9Cdb.png)
+![Loss Function](https://i.imgur.com/rYk9Cdb.png)  
+  
+Smooth L1 loss function(아래)을 통해 Loss를 계산한다
+![Smoth](https://i.imgur.com/tpSqo2l.png)
