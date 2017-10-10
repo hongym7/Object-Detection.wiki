@@ -39,7 +39,10 @@ ROI 크기 때문에 손실되는 data
 * lambda: Balancing parameter. Ncls와 Nreg 차이로 발생하는 불균형을 방지하기 위해 사용된다. cls에 대한 mini-batch의 크기가 256(=Ncls)이고, 이미지 내부에서 사용된 모든 anchor의 location이 약 2,400(=Nreg)라 하면 lamda 값은 10 정도로 설정한다.
 * ti: Predicted Bounding box
 * ti*: Ground-truth box  
-  
+
+Classification Loss - 교차 엔트로피 오차  
+−∑iyilog(y′i)
+
 Bounding box regression 과정(Lreg)에서는 4개의 coordinate들에 대해 다음과 같은 연산을 취한 후,
 ![Loss Function](https://i.imgur.com/rYk9Cdb.png)  
   
