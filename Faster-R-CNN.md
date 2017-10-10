@@ -29,8 +29,10 @@ R-CNN 같이 region-based detectors 에 사용되는 convolution feature maps �
 
 문제점
 ROI 크기 때문에 손실되는 data
+  
+  
 
-Loss Function
+### Loss Function
 ![Loss Function](https://i.imgur.com/DJILbtx.png)
 * pi: Predicted probability of anchor
 * pi*: Ground-truth label (1: anchor is positive, 0: anchor is negative)
