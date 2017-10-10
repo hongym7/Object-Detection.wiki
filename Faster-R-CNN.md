@@ -41,7 +41,7 @@ ROI 크기 때문에 손실되는 data
 * ti*: Ground-truth box  
 
 Classification Loss - 교차 엔트로피 오차  
-−∑iyilog(y′i)
+![Cross Entropy](https://i.imgur.com/Tmodvb5.png)
 
 Bounding box regression 과정(Lreg)에서는 4개의 coordinate들에 대해 다음과 같은 연산을 취한 후,
 ![Loss Function](https://i.imgur.com/rYk9Cdb.png)  
