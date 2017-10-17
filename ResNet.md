@@ -1,5 +1,5 @@
 - Residual Connection  
- `    # conv_2x
+ `# conv_2x
     for i in range(3):
         x0 = x
         x = Conv2D(x, [3, 3, 64, 64], [1, 1, 1, 1], 'SAME', name='conv2_'+str(i+1)+'a')
