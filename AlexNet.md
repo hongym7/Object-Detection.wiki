@@ -1,0 +1,4 @@
+- ILSVRC Winner ('12) - 최초의 CNN 네트워크 적용  
+- Input Size : 227x227x3  
+- 최초의 ReLU 사용  
+- Dropout 0.5, Batch Size 128, SGD Momentum 0.9
