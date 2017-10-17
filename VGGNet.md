@@ -1,0 +1,5 @@
+- Small Filter, Deeper Networks  
+- 16, 19 Layer  
+- Only 3x3 CONV stride 1, pad 1 and 2x2 MAX POOL stride 2  
+- Why? 3x3 CONV Layer : 3x3 CONV를 3번 한 것과 7X7 CONV를 1번 한 것의 효과는 동일하나, Parameter의 개수가 줄어들어 계산이 빨라진다.  
+-  
