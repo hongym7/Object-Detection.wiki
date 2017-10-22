@@ -2,11 +2,12 @@
   
 ![Trant_Layer_Accurancy](https://i.imgur.com/bPYOV2N.png)  
   
-![Residual Network](https://i.imgur.com/t4Y9Rpy.png)
+
 
 - Residual Connection  
-
-
+![Residual Network](https://i.imgur.com/t4Y9Rpy.png)
+  
+  
 
 
 - [Source](https://github.com/hongym7/Object-Detection/blob/master/ResNet34_ANSWER.py)
