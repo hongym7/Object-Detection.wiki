@@ -14,5 +14,9 @@ Max-Pooling 의 경우 1x1 이 뒤에 있는 이유
 결론  
 Conv 연산을 좀 더 작은 형태의 Conv 연산 조합으로 쪼갤 수 있다. 이렇게 하면 정확도는 올리고, 컴퓨팅 작업량은 줄일 수 있다.
 
+![보조 softmax](https://i.imgur.com/viY3IOv.png)  
+노란색 의 영역은 softmax 영역으로 망 전체에 총 3 개가 있다. 실제 마지막 Layer 가 진짜배기 softmax 레이어이고 나머지 2개는 보조 softmax 레이어이다. 이는 망이 깊어질 때 발생하는 vanishing 문제를 해결하고자 중간 층에서도 Backprop을 수행하여 weight 갱신을 시도하는 것이다. 이렇게하면 당연히 아래 쪽 weight도 좀 더 쉽게 weight가 갱신될 것이다. 물론 가장 중요한 softmax 레이어는 마지막 레이어에 연결된 것이므로 보조 레이어는 학습시에 비율을 반영하여 Loss 함수에 반영한다. 전체 Loss 값에 0.3 비율로 포함된다고 한다  
+
+
 - FC 사용하지 않음  
 - 
