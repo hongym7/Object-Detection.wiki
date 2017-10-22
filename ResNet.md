@@ -5,7 +5,12 @@
 
 
 - Residual Connection  
-![Residual Network](https://i.imgur.com/t4Y9Rpy.png)
+![Residual Network](https://i.imgur.com/t4Y9Rpy.png)  
+  
+  
+- Network   
+![Resnet Network](https://i.imgur.com/Iy0JmC3.png)  
+
   
   
 
