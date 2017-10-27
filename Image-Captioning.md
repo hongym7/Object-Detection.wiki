@@ -1,3 +1,0 @@
-CNN : Encoder
-RNN : Decoder  
-  
