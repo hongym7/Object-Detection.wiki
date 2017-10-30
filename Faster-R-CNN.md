@@ -18,6 +18,8 @@ RPN
 * 가장 높은 Intersection-over-Union(IoU)을 가지고 있는 anchor.
 * IoU > 0.7 을 만족하는 anchor.  
   
+Positive  >= 0.7 > don't care > 0.3 >= Negative 
+  
   
 
 비교결과
