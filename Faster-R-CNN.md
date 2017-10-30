@@ -10,10 +10,14 @@ RPN
 * 4k(x, y, width, height) coordinates regression layer
 * FCN (Fully Convolution Network)
 
+설정된 anchor 가 본래 Feature에서 벗어난 영역이 있을때  
+* Training 에서 anchor 영역을 Feature 만큼만 clip.  
+* Test 에서 anchor가 feature 영역을 벗어날을 때는 해당 anchor를 사용하지 않음.
+
 특정 anchor에 positive label이 할당되는 데에는 다음과 같은 기준이 있다.
 * 가장 높은 Intersection-over-Union(IoU)을 가지고 있는 anchor.
-* IoU > 0.7 을 만족하는 anchor.
-
+* IoU > 0.7 을 만족하는 anchor.  
+  
 비교결과
 Fast R-CNN : 198 ms
 Faster R-CNN : 59 ms
