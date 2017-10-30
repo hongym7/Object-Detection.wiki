@@ -18,6 +18,8 @@ RPN
 * 가장 높은 Intersection-over-Union(IoU)을 가지고 있는 anchor.
 * IoU > 0.7 을 만족하는 anchor.  
   
+  
+
 비교결과
 Fast R-CNN : 198 ms
 Faster R-CNN : 59 ms
